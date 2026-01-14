@@ -1,0 +1,63 @@
+{
+    "capacity": {
+        "B1": {
+            "car": 23,
+            "moto": 3004,
+            "big_bus": 5,
+            "medium_bus": 11,
+            "heavy_moto": 4
+        },
+        "B2": {
+            "car": 456
+        },
+        "B3": {
+            "car": 499
+        }
+    },
+    "occupancy": {
+        "B1": {
+            "car": 10,
+            "moto": 1500,
+            "big_bus": 1,
+            "medium_bus": 3,
+            "heavy_moto": 2
+        },
+        "B2": {
+            "car": 300
+        },
+        "B3": {
+            "car": 120
+        }
+    },
+    "env": {
+        "weather": "陰天",
+        "rain_prob": 20,
+        "aqi": 42,
+        "traffic_exit_a": "壅塞",
+        "traffic_exit_b": "順暢",
+        "broadcast_msg": "",
+        "last_update": "2026-01-14 17:35:53"
+    },
+    "validations": [
+        {
+            "time_log": "2026-01-14 17:35:16",
+            "unit": "衛生局",
+            "type": "貴賓/公務 (全日免費)",
+            "plate": "ABC-1234",
+            "visit_date": "2026-01-15",
+            "time_range": "17:35 - 18:35",
+            "hours_total": 1.0
+        }
+    ],
+    "rentals": [
+        {
+            "date": "2026-01-14",
+            "name": "陳先生",
+            "id": "F123456789",
+            "unit": "X",
+            "plate": "ABC-1234",
+            "type": "🔶 一般民眾 - 汽車全日",
+            "status": "待審核"
+        }
+    ]
+}
